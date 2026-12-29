@@ -6,7 +6,7 @@
   "music": "Darkly comic instrumental: plodding pizzicato strings and low bassoon over a steady creaking wooden rhythm, Victorian mood, turning into a light upbeat groove for the last third, no vocals, a bed under narration",
   "characters": {
     "cubitt": "An original caricature of William Cubitt, an English engineer of the 1810s in his early thirties: short, barrel-chested and wide, enormous fluffy dark side whiskers that stick out past his ears, high domed forehead, tiny proud eyes, a very tall stovepipe hat, bottle-green tailcoat, mustard waistcoat, high white cravat, a brass folding ruler always in one hand",
-    "wilde": "An original caricature of Oscar Wilde at about forty as a Victorian prisoner: very tall, big and soft-shouldered, long heavy oval face with a large chin, full lips, droopy melancholy eyes, dark hair cropped short, one eyebrow permanently raised, plain rough grey prison jacket and trousers and a small round grey cap",
+    "wilde": "An original caricature of Oscar Wilde at about forty as a Victorian prisoner who still carries himself like a poet: very tall, big and soft, a long smooth pear-shaped oval face, completely clean-shaven with NO stubble and no beard shadow, soft full cheeks, a small rounded chin (not a big jaw), very full curvy lips, large heavy-lidded dreamy eyes, one eyebrow arched high, dark hair parted in the centre with soft waves to the ears, a languid theatrical pose with one limp wrist raised as if holding a flower and the other hand on his hip, long elegant fingers, plain grey prison jacket worn like a fine velvet coat with a grey rag knotted at the neck like a silk cravat, no hat",
     "maya": "Maya, an original present-day gym beginner in her thirties: average soft build, big round glasses, a huge curly dark bun on top of her head, loose coral t-shirt, dark ink-navy leggings, lime green trainers, a small towel around her neck"
   },
   "sfx": [
@@ -59,8 +59,8 @@
       "at": "they climb",
       "ch": [],
       "st": "int",
-      "img": "Overhead view of a row of prisoners on the wheel, each boxed between tall wooden partitions like narrow stalls, each one facing a blank plank wall close to his nose.",
-      "mov": "They trudge in unison; one tries to peek round his partition and snaps back. Camera: slow sideways glide."
+      "img": "Wide rear three-quarter view of the enormous wooden treadwheel: five prisoners stand upright on its steps, seen full body from behind, legs mid-climb, hands on a rail. Tall wooden partitions between them box each man into his own narrow stall, facing blank planks. Every prisoner wears the SAME plain rough grey jacket, grey trousers and grey cap; no stripes, no red, no blue, nobody sitting, no benches.",
+      "mov": "The wheel's steps roll downward and all five men climb in unison, knees lifting high, bodies bobbing; one tries to lean round his partition and snaps back. Camera: slow push-in."
     },
     {
       "at": "some wheels",
@@ -122,8 +122,8 @@
       "at": "helps you",
       "ch": ["maya"],
       "st": "int",
-      "img": "Over-the-shoulder shot: MAYA holds up a plain smartphone towards a seated chest press machine; four flat lime green corner brackets frame the machine, no words on the phone screen; she smiles with growing confidence.",
-      "mov": "The four lime brackets snap into place around the machine and she grins and nods. Camera: gentle push-in towards the machine."
+      "img": "MAYA stands on the left third of the frame, waist-up, seen in profile, smiling as she holds up a plain dark smartphone, its screen turned away from us. On the right, one whole unbranded seated chest press machine is completely visible with space around it. Exactly four flat lime green L-shaped corner brackets, one set only, sit around the machine, one at each corner, all fully inside the frame. No brackets around the phone.",
+      "mov": "The four lime brackets pulse once around the machine and stay in place; Maya looks from her phone to the machine and nods with a confident grin. The machine stays fully in view. Camera: static."
     }
   ]
 }
