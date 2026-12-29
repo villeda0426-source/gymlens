@@ -1,0 +1,9 @@
+{
+  "prompt": "Dark ink #0E1116 background. Headline near the top in cream: \"What did you lift last time?\" with \"last time?\" in coral. Below, side by side: on the left, a slightly crumpled yellow paper sticky note tilted a few degrees with messy handwritten pen text \"bench 95? 105??\" partly scratched out; on the right, larger, a front-facing iPhone showing the workout screen from the second reference image, with exercise title \"Dumbbell floor press\", big \"20\" LBS and big \"8\" REPS tiles and the lime \"Log set\" button, and a timer reading \"12:38\". Sub-line in light grey: \"Every set, rep and weight. Saved.\" CTA pill: \"Download for iPhone\". STYLE: Premium, flat, minimal Meta feed ad for a fitness app. Brand colors: ink #0E1116, cream #F5F3EE, coral #FF6B61, action red #C53838, lime #9AD63A. Headline in Outfit SemiBold (geometric rounded sans), sentence case, very large, tight letter-spacing, tight line height. Supporting text in Figtree. Small Spotlift logo and wordmark centered at the top, exactly like the first reference image, but with the dark letters and brackets changed to cream so they read on the dark background. CTA is one full-pill button in action red #C53838 with white bold text. No drop shadows, no robots, no glowing AI imagery, no gym brand logos, no people's faces, no app store badges, no URLs, no handles. Use ONLY the wordmark and look from the first reference, do not copy its layout. Any phone screen must match the second reference image's interface faithfully. Render all text exactly as written, spelled correctly, and add no other marketing text. Keep all important content at least 9% away from the top and bottom edges because the image will be cropped.",
+  "aspect_ratio": "3:4",
+  "resolution": "2K",
+  "input_urls": [
+    "https://spotlift.app/og-image.png",
+    "https://spotlift.app/screens/workout.webp"
+  ]
+}

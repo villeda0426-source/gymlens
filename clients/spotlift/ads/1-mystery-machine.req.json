@@ -1,0 +1,9 @@
+{
+  "prompt": "Dark ink #0E1116 background. Headline near the top in cream: \"What does this machine even do?\" with the words \"even do?\" in coral. Below it, a realistic photograph of an unbranded seated chest press machine in a quiet gym, in a large rounded-corner frame, with four lime #9AD63A corner scan brackets around the machine. Overlapping the bottom of the photo, a clean white rounded result card with a small dumbbell icon, small grey text \"Looks like\", bold text \"Chest Press Machine\", and three small pill tags \"Chest\", \"Triceps\", \"Front Deltoids\". Under it one line in light grey: \"Take a photo. See the setup, muscles and tips.\" CTA pill: \"Download for iPhone\". Do not draw a phone. STYLE: Premium, flat, minimal Meta feed ad for a fitness app. Brand colors: ink #0E1116, cream #F5F3EE, coral #FF6B61, action red #C53838, lime #9AD63A. Headline in Outfit SemiBold (geometric rounded sans), sentence case, very large, tight letter-spacing, tight line height. Supporting text in Figtree. Small Spotlift logo and wordmark centered at the top, exactly like the first reference image, but with the dark letters and brackets changed to cream so they read on the dark background. CTA is one full-pill button in action red #C53838 with white bold text. No drop shadows, no robots, no glowing AI imagery, no gym brand logos, no people's faces, no app store badges, no URLs, no handles. Use ONLY the wordmark and look from the first reference, do not copy its layout. Any phone screen must match the second reference image's interface faithfully. Render all text exactly as written, spelled correctly, and add no other marketing text. Keep all important content at least 9% away from the top and bottom edges because the image will be cropped.",
+  "aspect_ratio": "3:4",
+  "resolution": "2K",
+  "input_urls": [
+    "https://spotlift.app/og-image.png",
+    "https://spotlift.app/screens/scan.webp"
+  ]
+}

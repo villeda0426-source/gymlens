@@ -1,0 +1,9 @@
+{
+  "prompt": "Cream #F5F3EE background. Headline near the top in ink: \"Stop wandering. Start with a plan.\" with \"Start with a plan.\" in coral. Below, one large front-facing iPhone showing the plan screen from the second reference image, with its large \"Horizontal press + shoulders\" workout card and red \"Start workout\" button, the lower part of the phone cropped behind the bottom area. Behind the phone, a single thin meandering dashed ink line that wanders and loops from the left edge, then becomes a straight solid lime line as it reaches the phone. Sub-line: \"Built around your goals, schedule and equipment.\" CTA pill: \"Download for iPhone\". STYLE: Premium, flat, minimal Meta feed ad for a fitness app. Brand colors: ink #0E1116, cream #F5F3EE, coral #FF6B61, action red #C53838, lime #9AD63A. Headline in Outfit SemiBold (geometric rounded sans), sentence case, very large, tight letter-spacing, tight line height. Supporting text in Figtree. Small Spotlift logo and wordmark centered at the top, exactly like the first reference image. CTA is one full-pill button in action red #C53838 with white bold text. No drop shadows, no robots, no glowing AI imagery, no gym brand logos, no people's faces, no app store badges, no URLs, no handles. Use ONLY the wordmark and look from the first reference, do not copy its layout. Any phone screen must match the second reference image's interface faithfully. Render all text exactly as written, spelled correctly, and add no other marketing text. Keep all important content at least 9% away from the top and bottom edges because the image will be cropped.",
+  "aspect_ratio": "3:4",
+  "resolution": "2K",
+  "input_urls": [
+    "https://spotlift.app/og-image.png",
+    "https://spotlift.app/screens/plan.webp"
+  ]
+}

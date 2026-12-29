@@ -1,0 +1,9 @@
+{
+  "prompt": "Cream #F5F3EE background. Headline near the top in ink: \"Only got 30 minutes?\" with \"30 minutes?\" in coral. Below, a large simple chat exchange, not inside a phone: a right-aligned ink #0E1116 rounded bubble with cream text \"I've only got 30 minutes today.\" Then a left-aligned white rounded card with a thin border, labelled \"Coach\" beside the small round purple-and-orange node icon from the second reference image, with text \"Here's a shorter version. Want to use it?\", a bold line \"Full Body\", a row of two stat tiles reading \"5 exercises\" and \"~30 minutes\", and two pill buttons \"Choose this\" in red and \"Adjust this\" outlined. Sub-line: \"Tell your AI Coach what changed. You make the call.\" CTA pill: \"Download for iPhone\". STYLE: Premium, flat, minimal Meta feed ad for a fitness app. Brand colors: ink #0E1116, cream #F5F3EE, coral #FF6B61, action red #C53838, lime #9AD63A. Headline in Outfit SemiBold (geometric rounded sans), sentence case, very large, tight letter-spacing, tight line height. Supporting text in Figtree. Small Spotlift logo and wordmark centered at the top, exactly like the first reference image. CTA is one full-pill button in action red #C53838 with white bold text. No drop shadows, no robots, no glowing AI imagery, no gym brand logos, no people's faces, no app store badges, no URLs, no handles. Use ONLY the wordmark and look from the first reference, do not copy its layout. Any phone screen must match the second reference image's interface faithfully. Render all text exactly as written, spelled correctly, and add no other marketing text. Keep all important content at least 9% away from the top and bottom edges because the image will be cropped.",
+  "aspect_ratio": "3:4",
+  "resolution": "2K",
+  "input_urls": [
+    "https://spotlift.app/og-image.png",
+    "https://spotlift.app/screens/options.webp"
+  ]
+}
