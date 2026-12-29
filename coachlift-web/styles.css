@@ -366,3 +366,6 @@ footer{padding:24px 0}
 @media(max-width:1000px){.nav-center{gap:20px}.beta-layout{gap:40px}.beta-copy h1{font-size:52px}.beta-lead{font-size:16px}.hero-actions .text-link{justify-content:center;flex-basis:100%;margin-top:-8px}}
 @media(max-width:850px){.beta-main{padding:48px 0 64px}.beta-layout{grid-template-columns:1fr;gap:48px}.beta-copy h1{font-size:48px}.beta-visual{padding-top:40px}.beta-phone{width:240px}.beta-visual-word{font-size:130px;left:0}.beta-image-caption{margin-top:28px}}
 @media(max-width:560px){.hero-actions .text-link{flex-basis:auto;margin-top:0}.hero-actions .android-link{min-width:238px}.download-actions{flex-direction:column;align-items:center}.beta-signup{font-size:12px;padding-inline:16px}.beta-copy h1{font-size:44px}.footer-links{flex-wrap:wrap}}
+/* Link from the homepage to the equipment guides. */
+.guide-link{margin-top:28px;padding-top:24px;border-top:1px solid #dedad1;font-size:16px;color:var(--secondary)}
+.guide-link a{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-left:6px;color:var(--text);font-weight:700;text-decoration:underline;text-underline-offset:4px}
