@@ -1,0 +1,129 @@
+{
+  "title": "The treadmill was invented to punish prisoners",
+  "text": "Twenty men are climbing a staircase that never ends. They're in prison, and this is their punishment. The man behind it is William Cubitt, an English engineer. In eighteen eighteen, he wants idle prisoners put to work. So he builds a giant wheel, covered in steps. Every step pushes the wheel down, so you have to keep climbing. They climb for hours, in silence, staring at a wooden wall. Some wheels grind corn. Some grind nothing at all. Even Oscar Wilde does time on one. By the early nineteen hundreds, Britain gets rid of it. Then, decades later, an engineer builds a running version for the home. And people pay for it. So if the treadmill feels like punishment, you're not imagining it. Every machine has a story. SpotLift helps you learn how to use yours.",
+  "voice": "Deep_Voice_Man",
+  "voice_speed": 1.12,
+  "music": "Darkly comic instrumental: plodding pizzicato strings and low bassoon over a steady creaking wooden rhythm, Victorian mood, turning into a light upbeat groove for the last third, no vocals, a bed under narration",
+  "characters": {
+    "cubitt": "An original caricature of William Cubitt, an English engineer of the 1810s in his early thirties: short, barrel-chested and wide, enormous fluffy dark side whiskers that stick out past his ears, high domed forehead, tiny proud eyes, a very tall stovepipe hat, bottle-green tailcoat, mustard waistcoat, high white cravat, a brass folding ruler always in one hand",
+    "wilde": "An original caricature of Oscar Wilde at about forty as a Victorian prisoner who still carries himself like a poet: very tall, big and soft, a long smooth pear-shaped oval face, completely clean-shaven with NO stubble and no beard shadow, soft full cheeks, a small rounded chin (not a big jaw), very full curvy lips, large heavy-lidded dreamy eyes, one eyebrow arched high, dark hair parted in the centre with soft waves to the ears, a languid theatrical pose with one limp wrist raised as if holding a flower and the other hand on his hip, long elegant fingers, plain grey prison jacket worn like a fine velvet coat with a grey rag knotted at the neck like a silk cravat, no hat",
+    "maya": "Maya, an original present-day gym beginner in her thirties: average soft build, big round glasses, a huge curly dark bun on top of her head, loose coral t-shirt, dark ink-navy leggings, lime green trainers, a small towel around her neck"
+  },
+  "sfx": [
+    ["this is their punishment", "sting", 0.25]
+  ],
+  "shots": [
+    {
+      "at": "twenty men",
+      "ch": [],
+      "st": "int",
+      "img": "Low wide angle inside a gloomy 1810s English prison hall: a long row of weary men in rough grey uniforms, seen from behind, side by side on the wooden steps of an enormous horizontal wooden wheel, gripping a rail above them, shafts of dusty light.",
+      "mov": "The huge wheel turns slowly towards them and all the men step up together, again and again. Camera: slow push-in."
+    },
+    {
+      "at": "they're in prison",
+      "ch": [],
+      "st": "int",
+      "img": "Close-up of one skinny exhausted prisoner in a grey cap, sweat flying off his long nose, eyes bulging; behind him a stout moustached warden in a dark blue uniform folds his arms, unimpressed.",
+      "mov": "The prisoner puffs his cheeks and glances back hopefully; the warden slowly shakes his head. Camera: quick punch-in."
+    },
+    {
+      "at": "the man behind",
+      "ch": ["cubitt"],
+      "st": "ext",
+      "img": "WILLIAM CUBITT stands proudly in front of a grey stone prison gate, chest puffed out, brass folding ruler raised, low heroic angle.",
+      "mov": "He snaps the ruler open with a flourish and lifts his chin. Camera: slight tilt up."
+    },
+    {
+      "at": "he wants",
+      "ch": ["cubitt"],
+      "st": "int",
+      "img": "Wide shot of a prison yard room: a dozen prisoners in grey lounge about, yawning, asleep on benches, one balancing a shoe on his nose; WILLIAM CUBITT stands small in the doorway, scandalised.",
+      "mov": "A prisoner yawns and slides off his bench; Cubitt's whiskers bristle and he recoils. Camera: slow pan."
+    },
+    {
+      "at": "so he builds",
+      "ch": ["cubitt"],
+      "st": "int",
+      "img": "WILLIAM CUBITT, tiny in the frame, pulls a big cloth off a colossal wooden wheel shaped like a wide cylinder ringed with steps; two carpenters gape beside him.",
+      "mov": "The cloth whips away and dust billows; the two carpenters' jaws drop. Camera: crane up the wheel."
+    },
+    {
+      "at": "every step",
+      "ch": [],
+      "st": "int",
+      "img": "Extreme close-up from the side: worn leather boots on the wooden steps of the giant wheel, one boot pressing a step down while the other reaches for the next.",
+      "mov": "The step sinks under the boot, the next step rolls down, and the boots scramble to keep up. Camera: locked, close."
+    },
+    {
+      "at": "they climb",
+      "ch": [],
+      "st": "int",
+      "img": "Wide rear three-quarter view of the enormous wooden treadwheel: five prisoners stand upright on its steps, seen full body from behind, legs mid-climb, hands on a rail. Tall wooden partitions between them box each man into his own narrow stall, facing blank planks. Every prisoner wears the SAME plain rough grey jacket, grey trousers and grey cap; no stripes, no red, no blue, nobody sitting, no benches.",
+      "mov": "The wheel's steps roll downward and all five men climb in unison, knees lifting high, bodies bobbing; one tries to lean round his partition and snaps back. Camera: slow push-in."
+    },
+    {
+      "at": "some wheels",
+      "ch": [],
+      "st": "int",
+      "img": "Insert: heavy millstones grinding golden corn, flour pouring into a sack, big wooden gears turning behind.",
+      "mov": "The stones turn, flour puffs out in a cloud. Camera: slow push-in on the flour."
+    },
+    {
+      "at": "some grind nothing",
+      "ch": [],
+      "st": "night",
+      "img": "Outside on a prison rooftop at dusk: a large plain wooden fan spinning uselessly in the wind, attached to nothing, a confused pigeon sitting beside it.",
+      "mov": "The fan spins pointlessly; the pigeon follows it with its head and gets its feathers blown back. Camera: static."
+    },
+    {
+      "at": "even oscar",
+      "ch": ["wilde"],
+      "st": "int",
+      "img": "Medium shot from the side of OSCAR WILDE on the treadwheel in prison grey, wearily elegant, one hand on the rail, the other held out as if holding an invisible flower; a small bald prisoner next to him stares.",
+      "mov": "He steps, sighs grandly and raises his eyebrow; the small prisoner looks him up and down. Camera: slow push-in."
+    },
+    {
+      "at": "by the early",
+      "ch": [],
+      "st": "ext",
+      "img": "Wide shot of a sunny prison yard around 1900: workmen in flat caps haul the broken wooden wheel away on a horse cart while a relieved warden waves goodbye.",
+      "mov": "The cart jolts off, a plank falls from the wheel, the warden waves a handkerchief. Camera: static wide."
+    },
+    {
+      "at": "then decades",
+      "ch": [],
+      "st": "int",
+      "img": "A late-1960s suburban living room with patterned wallpaper and an orange sofa: a lanky inventor with thick black glasses, short sleeves and a tie proudly presents a simple early home treadmill with a moving belt and a handlebar; his wife looks on from the sofa over her coffee cup.",
+      "mov": "He flips a switch, the belt starts and he jogs with a huge grin; she slowly lowers her cup. Camera: quick punch-in."
+    },
+    {
+      "at": "and people pay",
+      "ch": [],
+      "st": "int",
+      "img": "Wide shot of a bright present-day gym: a long row of sweaty people in colourful gym clothes on modern unbranded treadmills, seen from behind side by side, echoing a row of prisoners on a wheel.",
+      "mov": "They all jog in step in perfect unison. Camera: slow push-in."
+    },
+    {
+      "at": "so if the treadmill",
+      "ch": ["maya"],
+      "st": "int",
+      "img": "Close-up of MAYA on a modern unbranded treadmill, glasses fogged and sliding down her nose, bun wobbling, horrified; on the next treadmill the ghostly pale-blue figure of a Victorian prisoner in grey jogs beside her and nods in sympathy.",
+      "mov": "She turns, sees the ghost and does a double take; he gives her a tired nod. Camera: quick punch-in."
+    },
+    {
+      "at": "every machine",
+      "ch": ["maya"],
+      "st": "int",
+      "img": "Wide shot: MAYA stands with a hand on her hip in a bright gym full of strange unbranded weight machines with cables, pads and levers, curious, seen from three-quarter behind.",
+      "mov": "She looks from one machine to the next and tilts her head. Camera: slow arc around her."
+    },
+    {
+      "at": "helps you",
+      "ch": ["maya"],
+      "st": "int",
+      "img": "MAYA stands on the left third of the frame, waist-up, seen in profile, smiling as she holds up a plain dark smartphone, its screen turned away from us. On the right, one whole unbranded seated chest press machine is completely visible with space around it. Exactly four flat lime green L-shaped corner brackets, one set only, sit around the machine, one at each corner, all fully inside the frame. No brackets around the phone.",
+      "mov": "The four lime brackets pulse once around the machine and stay in place; Maya looks from her phone to the machine and nods with a confident grin. The machine stays fully in view. Camera: static."
+    }
+  ]
+}
